@@ -1,7 +1,12 @@
-flask==2.3.3
-flask-cors==4.0.0
+Flask==2.3.3
+Pillow==10.0.0
+transformers==4.36.2
+torch==2.1.0
+torchvision==0.16.0
+accelerate==0.25.0
 requests==2.31.0
-pillow==10.0.0
 python-dotenv==1.0.0
-
-gunicorn==21.2.0
+Werkzeug==2.3.7
+sentencepiece==0.1.99
+protobuf==4.25.1
+numpy==1.24.3
